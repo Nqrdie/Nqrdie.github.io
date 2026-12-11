@@ -1,170 +1,127 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>SecureLogin | Roy van Leeuwen</title>
-  <meta name="description" content="SecureLogin by Roy van Leeuwen: A login system built with React, Vite, TypeScript, Postgresql, ASP.NET, and Caddy. It provides authentication for web applications.">
-  <meta name="keywords" content="">
-
-  <!-- Favicons -->
+  <meta name="description" content="SecureLogin is a full-stack authentication application built with React, Vite, ASP.NET Core, and PostgreSQL. The project features JWT-based authentication, bcrypt password hashing, email verification, security-focused middleware such as Helmet, and Caddy for secure web serving. It serves as a practical demonstration of secure application design, deployment, and modern DevOps-oriented development practices.">
   <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307070d'/%3E%3Cpath d='M18 41 8 31l10-10 4 4-6 6 6 6-4 4Zm28 0-4-4 6-6-6-6 4-4 10 10-10 10ZM27 46l-5-1 15-28 5 1-15 28Z' fill='%23a855f7'/%3E%3C/svg%3E" rel="icon">
-
-  <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-    rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
   <link href="../assets/css/main.css" rel="stylesheet">
 </head>
-
 <body class="portfolio-details-page">
-
   <header id="header" class="header d-flex align-items-center fixed-top">
     <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-
-      <a href="../index.html" class="logo d-flex align-items-center" aria-label="Roy van Leeuwen home">
-        <span class="brand-logo" aria-hidden="true"></span>
-      </a>
-
+      <a href="../index.html" class="logo d-flex align-items-center" aria-label="Roy van Leeuwen home"><span class="brand-logo" aria-hidden="true"></span></a>
       <nav id="navmenu" class="navmenu" aria-label="Project navigation">
         <ul>
           <li><a href="../index.html" class="page-link">Home</a></li>
-          <li class="nav-page-item"><a href="../Portfolio/" class="page-link">Portfolio</a></li>
+          <li class="nav-page-item"><a href="../Portfolio/" class="page-link">Projects</a></li>
           <li><a href="#project-title" class="page-link active">SecureLogin</a></li>
-          <li><a href="#project-information" class="section-link">Information</a></li>
+          <li><a href="#project-title" class="section-link">Overview</a></li>
+          <li><a href="#project-gallery" class="section-link">Screenshots</a></li>
           <li><a href="#project-code" class="section-link">Code</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
-
     </div>
   </header>
-
   <main class="main">
-
-    <!-- Page Title -->
     <div id="project-title" class="page-title project-page-title" data-aos="fade">
-      <div class="heading">
-        <div class="container">
-          <div class="row d-flex justify-content-center text-center">
-            <div class="col-lg-8">
-              <h1>SecureLogin</h1>
-            </div>
+      <div class="heading"><div class="container"><div class="row d-flex justify-content-center text-center"><div class="col-lg-8">
+        <h1>SecureLogin</h1>
+        <p class="inventory-project-subtitle">A full-stack authentication system built around secure account access.</p>
+      </div></div></div></div>
+    </div>
+    <section class="section dev-section project-detail-section inventory-project">
+      <div class="container">
+        <div class="inventory-project-facts" data-aos="fade-up">
+          <div><span>Built with</span><strong>React · ASP.NET Core · PostgreSQL</strong></div>
+          <div><span>Project date</span><strong>30th May, 2026</strong></div>
+          <div><span>Time invested</span><strong>~80 hours</strong></div>
+        </div>
+        <div class="project-actions" data-aos="fade-up">
+          <a class="project-action-link" href="https://github.com/Nqrdie/SecureLogin" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> View source on GitHub</a>
+          <a class="project-action-link" href="https://secureloginapp.ddns.net" target="_blank" rel="noopener noreferrer"><i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Website</a>
+        </div>
+        <div id="project-overview" class="inventory-project-overview" data-aos="fade-up" data-aos-delay="80">
+          <div><span class="section-kicker">Overview</span><h2>Authentication designed with security in mind.</h2></div>
+          <p>SecureLogin is a full-stack authentication application built with React, Vite, ASP.NET Core, and PostgreSQL. The project features JWT-based authentication, bcrypt password hashing, email verification, security-focused middleware such as Helmet, and Caddy for secure web serving. It serves as a practical demonstration of secure application design, deployment, and modern DevOps-oriented development practices.</p>
+        </div>
+        <div class="inventory-feature-grid" data-aos="fade-up" data-aos-delay="120">
+            <article class="inventory-feature">
+              <i class="bi bi-shield-lock" aria-hidden="true"></i>
+              <h3>Secure authentication</h3>
+              <p>JWT-based sign-in with bcrypt password hashing.</p>
+            </article>
+            <article class="inventory-feature">
+              <i class="bi bi-envelope-check" aria-hidden="true"></i>
+              <h3>Verified email</h3>
+              <p>Account registration includes an email verification flow.</p>
+            </article>
+            <article class="inventory-feature">
+              <i class="bi bi-database-check" aria-hidden="true"></i>
+              <h3>Persistent accounts</h3>
+              <p>ASP.NET Core APIs connect to a PostgreSQL database.</p>
+            </article>
+            <article class="inventory-feature">
+              <i class="bi bi-globe2" aria-hidden="true"></i>
+              <h3>Production-minded stack</h3>
+              <p>React, Vite, security middleware, and Caddy for web serving.</p>
+            </article>
+        </div>
+        <div id="project-gallery" class="inventory-gallery-section" data-aos="fade-up">
+          <div class="inventory-gallery-heading"><div><span class="section-kicker">Project media</span><h2>Screenshots &amp; videos</h2></div><span>6 items</span></div>
+          <div class="inventory-gallery">
+            <figure class="inventory-gallery-item">
+              <a href="../assets/img/portfolio/SecureLogin/Login.png" class="glightbox" data-gallery="securelogin" data-title="SecureLogin project screenshot">
+                <img src="../assets/img/portfolio/SecureLogin/Login.png" alt="SecureLogin project screenshot" loading="lazy">
+              </a>
+              <figcaption>Login</figcaption>
+            </figure>
+            <figure class="inventory-gallery-item">
+              <a href="../assets/img/portfolio/SecureLogin/Register.png" class="glightbox" data-gallery="securelogin" data-title="SecureLogin project screenshot">
+                <img src="../assets/img/portfolio/SecureLogin/Register.png" alt="SecureLogin project screenshot" loading="lazy">
+              </a>
+              <figcaption>Register</figcaption>
+            </figure>
+            <figure class="inventory-gallery-item">
+              <a href="../assets/img/portfolio/SecureLogin/Email-verification.png" class="glightbox" data-gallery="securelogin" data-title="SecureLogin project screenshot">
+                <img src="../assets/img/portfolio/SecureLogin/Email-verification.png" alt="SecureLogin project screenshot" loading="lazy">
+              </a>
+              <figcaption>Email Verification</figcaption>
+            </figure>
+            <figure class="inventory-gallery-item">
+              <a href="../assets/img/portfolio/SecureLogin/email.png" class="glightbox" data-gallery="securelogin" data-title="SecureLogin project screenshot">
+                <img src="../assets/img/portfolio/SecureLogin/email.png" alt="SecureLogin project screenshot" loading="lazy">
+              </a>
+              <figcaption>Email</figcaption>
+            </figure>
+            <figure class="inventory-gallery-item">
+              <a href="../assets/img/portfolio/SecureLogin/email verified.png" class="glightbox" data-gallery="securelogin" data-title="SecureLogin project screenshot">
+                <img src="../assets/img/portfolio/SecureLogin/email verified.png" alt="SecureLogin project screenshot" loading="lazy">
+              </a>
+              <figcaption>Email Verified</figcaption>
+            </figure>
+            <figure class="inventory-gallery-item">
+              <a href="../assets/img/portfolio/SecureLogin/database.png" class="glightbox" data-gallery="securelogin" data-title="SecureLogin project screenshot">
+                <img src="../assets/img/portfolio/SecureLogin/database.png" alt="SecureLogin project screenshot" loading="lazy">
+              </a>
+              <figcaption>Database</figcaption>
+            </figure>
           </div>
         </div>
-      </div>
-    </div><!-- End Page Title -->
-
-    <!-- Portfolio Details Section -->
-    <section id="portfolio-details" class="portfolio-details section dev-section project-detail-section">
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-8">
-            <div class="portfolio-details-slider swiper init-swiper">
-
-              <script type="application/json" class="swiper-config">
-                {
-                  "loop": true,
-                  "speed": 600,
-                  "autoplay": {
-                    "delay": 9999999
-                  },
-                  "slidesPerView": "auto",
-                  "pagination": {
-                    "el": ".swiper-pagination",
-                    "type": "bullets",
-                    "clickable": true
-                  }
-                }
-              </script>
-
-              <div class="swiper-wrapper align-items-center">
-
-                <div class="swiper-slide">
-                  <img src="../assets/img/portfolio/SecureLogin/Login.png">
-                </div>
-
-                <div class="swiper-slide">
-                    <img src="../assets/img/portfolio/SecureLogin/Register.png">
-                </div>
-
-                <div class="swiper-slide">
-                    <img src="../assets/img/portfolio/SecureLogin/Email-verification.png">
-                </div>
-
-                <div class="swiper-slide">
-                    <img src="../assets/img/portfolio/SecureLogin/email.png">
-                </div>
-
-                <div class="swiper-slide">
-                    <img src="../assets/img/portfolio/SecureLogin/email verified.png">
-                </div>
-
-                <div class="swiper-slide">
-                    <img src="../assets/img/portfolio/SecureLogin/database.png">
-                </div>
-
-              </div>
-              <div class="swiper-pagination"></div>
-            </div>
-          </div>
-
-          <div class="col-lg-4">
-            <div id="project-information" class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
-              <h3>Project Information</h3>
-              <ul>
-                <li><strong>Name</strong> SecureLogin</li>
-                <li><strong>Details</strong> <small><i>React, Vite, ASP.NET Core, PostgreSQL, JWT, BCrypt, Caddy</i></small></li>
-                <li><strong>Project Date</strong> 30th May, 2026</li>
-                <li><strong>Project Duration</strong> ~80 hours</li>
-                <li><strong>GitHub</strong>
-                  <a href="https://github.com/Nqrdie/SecureLogin" target="_blank">SecureLogin</a>
-                </li>
-                 <li><strong>Proof of concept</strong>
-                  <a href="https://secureloginapp.ddns.net" target="_blank">Website</a>
-                </li>
-              </ul>
-
-              <h5><strong>Description</strong></h5>
-              <p>
-                SecureLogin is a full-stack authentication application built with React, Vite, ASP.NET Core, and PostgreSQL. The project features JWT-based authentication, bcrypt password hashing, email verification, security-focused middleware such as Helmet, and Caddy for secure web serving. It serves as a practical demonstration of secure application design, deployment, and modern DevOps-oriented development practices.
-              </p>
-              
-              <h5><strong>Role & Contribution</strong></h5>
-              <ul>
-                <li><strong>Solo project</strong></li>
-                <p>Full-stack development, database design, and API implementation</p>
-              </ul>
-            </div>
-          </div>
-          
-
-        <!-- Prism.js CSS -->
-        <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
-          rel="stylesheet" />
-
-        <div id="project-code" class="portfolio-info">
-          <h3>Code Snippets & Videos</h3>
-          <ul>
-            <li>Below are some code snippets from the project that I made you can view the full project on GitHub, the link is at the top.</li>
-          </ul>
-        </div>
-
-        <div class="code-snippets">
+        <section id="project-code" class="inventory-code-section" data-aos="fade-up">
+          <div class="inventory-gallery-heading"><div><span class="section-kicker">Implementation</span><h2>Code snippets</h2></div></div>
+          <div class="inventory-code-grid">
+          <article class="inventory-code-card"><div class="inventory-code-meta"><h3>Program.cs</h3><p><strong>Language</strong> C#</p><p><strong>Description</strong> Configures the application, authentication, services, database connection, and request pipeline.</p></div><div class="code-snippets">
           <div class="code-snippet-wrapper">
             <!-- Zoom buttons -->
             <div class="zoom-controls">
@@ -200,7 +157,7 @@ if (!string.IsNullOrEmpty(httpsCertPath))
     {
         builder.WebHost.ConfigureKestrel(options =>
         {
-            options.ListenLocalhost(5093); 
+            options.ListenLocalhost(5093);
         });
     }
 }
@@ -235,7 +192,7 @@ builder.Services.AddAuthentication(options =>
 builder.Services.AddAuthentication();
 
 builder.Services.Configure<EmailOptions>(builder.Configuration.GetSection("EmailOptions"));
-    
+
 builder.Services.AddScoped<IEmailService, EmailService>();
 
 builder.Services.AddDbContext<AppDbContext>(options =>
@@ -282,25 +239,9 @@ app.Run();
           </div>
 
           <!-- Right Side: Info and Video -->
-          <div class="right-content">
-            <div class="portfolio-info">
-              <h3>Program Script</h3>
-              <ul>
-                <li><strong>Language</strong> C#</li>
-                <li><strong>Description</strong> Configures application services including JWT authentication, PostgreSQL database connectivity, CORS policies, dependency injection, HTTPS configuration, and API middleware.</li>
-              </ul>
-            </div>
 
-            <!-- Video below the info -->
-            <div class="portfolio-video">
-            </div>
-          </div>
-        </div>
-
-
-
-
-        <div class="code-snippets">
+        </div></article>
+          <article class="inventory-code-card"><div class="inventory-code-meta"><h3>AccountController.cs</h3><p><strong>Language</strong> C#</p><p><strong>Description</strong> Handles account-related API requests, including registration and authentication flows.</p></div><div class="code-snippets">
           <div class="code-snippet-wrapper">
             <!-- Zoom buttons -->
             <div class="zoom-controls">
@@ -488,77 +429,22 @@ namespace API.Controllers
           </div>
 
           <!-- Right Side: Info and Video -->
-          <div class="right-content">
-            <div class="portfolio-info">
-              <h3>AccountController script</h3>
-              <ul>
-                <li><strong>Language</strong> C#</li>
-                <li><strong>Description</strong> Handles user registration, login, JWT generation, password hashing with BCrypt, email verification workflows, and protected API endpoints.</li>
-              </ul>
-            </div>
 
-            <!-- Video below the info -->
-            <div class="portfolio-video">
-            </div>
+        </div></article>
           </div>
-        </div>
-
-
-
-        <!-- Prism.js JS -->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-csharp.min.js"></script>
-
-
+        </section>
+        <div class="inventory-project-footer"><a class="text-link" href="../Portfolio/"><i class="bi bi-arrow-left" aria-hidden="true"></i> Back to Projects</a></div>
       </div>
-
-      </div>
-
-      </div>
-
-    </section><!-- /Portfolio Details Section -->
-
+    </section>
   </main>
-
-
-  <footer id="footer" class="footer dark-background">
-    <div class="container">
-      <h3 class="sitename">Links</h3>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://github.com/Nqrdie"><i class="bi bi-github"></i></a>
-        <a href="https://www.linkedin.com/in/roy-van-leeuwen-42a820341/"><i class="bi bi-linkedin"></i></a>
-      </div>
-      <div class="container">
-        <div class="copyright">
-          <span>Copyright</span> <strong class="px-1 sitename">Roy van Leeuwen</strong> <span>All Rights Reserved</span>
-        </div>
-
-      </div>
-    </div>
-  </footer>
-
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
-      class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
+  <footer id="footer" class="footer dark-background"><div class="container"><div class="copyright"><span>Copyright</span> <strong class="px-1 sitename">Roy van Leeuwen</strong> <span>All Rights Reserved</span></div></div></footer>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top"><i class="bi bi-arrow-up-short"></i></a>
   <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
   <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="../assets/vendor/php-email-form/validate.js"></script>
   <script src="../assets/vendor/aos/aos.js"></script>
-  <script src="../assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="../assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="../assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="../assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="../assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="../assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-
-  <!-- Main JS File -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-csharp.min.js"></script>
   <script src="../assets/js/main.js"></script>
-
 </body>
-
 </html>

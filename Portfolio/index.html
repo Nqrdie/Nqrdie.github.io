@@ -39,7 +39,8 @@
       <nav id="navmenu" class="navmenu" aria-label="Primary navigation">
         <ul>
           <li><a href="../index.html" class="page-link">Home</a></li>
-          <li class="nav-page-item"><a href="./" class="page-link active">Portfolio</a></li>
+          <li class="nav-page-item"><a href="./" class="page-link active">Projects</a></li>
+          <li class="nav-page-item"><a href="../Certificates/" class="page-link">Certificates</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
@@ -56,18 +57,29 @@
 
       <div class="container">
 
-        <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+        <div class="isotope-layout" data-default-filter="*" data-layout="fitRows" data-sort="original-order">
 
           <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
             <li data-filter="*" class="filter-active">All</li>
             <li data-filter=".filter-unity">Unity</li>
-            <li data-filter=".filter-p5js">p5js</li>
           </ul><!-- End Portfolio Filters -->
 
 <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
 
+          <!-- Inventory Management -->
+  <div class="col-lg-4 col-md-6 portfolio-item isotope-item">
+    <a href="../MateriaalManagement/" class="project-teaser tilt-card portfolio-card-link h-100" aria-label="Open Inventory Management project details">
+      <img src="../assets/img/portfolio/MateriaalManagement/Home%20screen.png" alt="Inventory Management dashboard">
+      <div>
+        <span>C# · .NET 8 · WPF · XAML</span>
+        <h3>Inventory Management</h3>
+        <p>Local-first inventory tracking with locations, crates, packing lists and loan management.</p>
+      </div>
+    </a>
+  </div><!-- End Portfolio Item -->
+
           <!-- SecureLogin -->
-  <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-unity">
+  <div class="col-lg-4 col-md-6 portfolio-item isotope-item">
     <a href="../SecureLogin/" class="project-teaser tilt-card portfolio-card-link h-100" aria-label="Open SecureLogin project details">
       <img src="../assets/img/portfolio/SecureLogin/Login.png" alt="SecureLogin project screenshot">
       <div>
@@ -123,31 +135,6 @@
         <span>Unity · Adventure</span>
         <h3>The All-Mighty Gumpy</h3>
         <p>A Story focused game where you find objects.</p>
-      </div>
-    </a>
-  </div><!-- End Portfolio Item -->
-
-
-  <!-- Tic Tac Toe -->
-  <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-p5js">
-    <a href="../TicTacToe/" class="project-teaser tilt-card portfolio-card-link h-100" aria-label="Open Tic Tac Toe project details">
-      <img src="../assets/img/portfolio/TicTacToe/TicTacToeMain.png" alt="Tic Tac Toe project screenshot">
-      <div>
-        <span>p5.js · Logic</span>
-        <h3>Tic Tac Toe</h3>
-        <p>Classic board game.</p>
-      </div>
-    </a>
-  </div><!-- End Portfolio Item -->
-
-  <!-- Rock Dodge -->
-  <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-p5js">
-    <a href="../RockDodge/" class="project-teaser tilt-card portfolio-card-link h-100" aria-label="Open Rock Dodge project details">
-      <img src="../assets/img/portfolio/RockDodge/rockdodge2p.png" alt="Rock Dodge two-player screenshot">
-      <div>
-        <span>p5.js · Arcade</span>
-        <h3>Rock Dodge</h3>
-        <p>A small arcade style dodging game.</p>
       </div>
     </a>
   </div><!-- End Portfolio Item -->

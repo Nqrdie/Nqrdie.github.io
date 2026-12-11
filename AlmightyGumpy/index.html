@@ -1,178 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The All-Mighty Gumpy | Roy van Leeuwen</title>
-  <meta name="description" content="The All-Mighty Gumpy by Roy van Leeuwen: a Unity game project with screenshots, media and development notes.">
-  <meta name="keywords" content="">
-
-  <!-- Favicons -->
+  <meta name="description" content="The All-mighty Gumpy is a game where you walk around and collect items to fight the big monster that is hiding in the kings bedroom. This game was made for the global game jam 2024 where the theme was make me laugh. I was really proud of this game since it was the first game i made in Unity with a group of artists.">
   <link href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307070d'/%3E%3Cpath d='M18 41 8 31l10-10 4 4-6 6 6 6-4 4Zm28 0-4-4 6-6-6-6 4-4 10 10-10 10ZM27 46l-5-1 15-28 5 1-15 28Z' fill='%23a855f7'/%3E%3C/svg%3E" rel="icon">
-
-  <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Raleway:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
-    rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Poppins:wght@400;500;600;700&family=Raleway:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="../assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="../assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
   <link href="../assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="../assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
   <link href="../assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
-
-  <!-- Main CSS File -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css" rel="stylesheet">
   <link href="../assets/css/main.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: Personal
-  * Template URL: https://bootstrapmade.com/personal-free-resume-bootstrap-template/
-  * Updated: Nov 04 2024 with Bootstrap v5.3.3
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
 </head>
-
 <body class="portfolio-details-page">
-
   <header id="header" class="header d-flex align-items-center fixed-top">
     <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
-
-      <a href="../index.html" class="logo d-flex align-items-center" aria-label="Roy van Leeuwen home">
-        <span class="brand-logo" aria-hidden="true"></span>
-      </a>
-
+      <a href="../index.html" class="logo d-flex align-items-center" aria-label="Roy van Leeuwen home"><span class="brand-logo" aria-hidden="true"></span></a>
       <nav id="navmenu" class="navmenu" aria-label="Project navigation">
         <ul>
           <li><a href="../index.html" class="page-link">Home</a></li>
-          <li class="nav-page-item"><a href="../Portfolio/" class="page-link">Portfolio</a></li>
-          <li><a href="#project-title" class="page-link">Almighty Gumpy</a></li>
-          <li><a href="#project-information" class="section-link active">Information</a></li>
+          <li class="nav-page-item"><a href="../Portfolio/" class="page-link">Projects</a></li>
+          <li><a href="#project-title" class="page-link active">The All-Mighty Gumpy</a></li>
+          <li><a href="#project-title" class="section-link">Overview</a></li>
+          <li><a href="#project-gallery" class="section-link">Screenshots</a></li>
           <li><a href="#project-code" class="section-link">Code</a></li>
         </ul>
         <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
       </nav>
-
     </div>
   </header>
-
   <main class="main">
-
-    <!-- Page Title -->
     <div id="project-title" class="page-title project-page-title" data-aos="fade">
-      <div class="heading">
-        <div class="container">
-          <div class="row d-flex justify-content-center text-center">
-            <div class="col-lg-8">
-              <h1>Almighty Gumpy</h1>
-            </div>
+      <div class="heading"><div class="container"><div class="row d-flex justify-content-center text-center"><div class="col-lg-8">
+        <h1>The All-Mighty Gumpy</h1>
+        <p class="inventory-project-subtitle">A story-led Unity game made with a team of artists for Global Game Jam 2024.</p>
+      </div></div></div></div>
+    </div>
+    <section class="section dev-section project-detail-section inventory-project">
+      <div class="container">
+        <div class="inventory-project-facts" data-aos="fade-up">
+          <div><span>Built with</span><strong>Unity · C#</strong></div>
+          <div><span>Project date</span><strong>20th January, 2024</strong></div>
+          <div><span>Time invested</span><strong>36h</strong></div>
+        </div>
+        <div class="project-actions" data-aos="fade-up">
+          <a class="project-action-link" href="https://github.com/Nqrdie/AlmightyGumpy" target="_blank" rel="noopener noreferrer"><i class="bi bi-github" aria-hidden="true"></i> View source on GitHub</a>
+
+        </div>
+        <div id="project-overview" class="inventory-project-overview" data-aos="fade-up" data-aos-delay="80">
+          <div><span class="section-kicker">Overview</span><h2>Explore, collect items, and face the monster.</h2></div>
+          <p>The All-mighty Gumpy is a game where you walk around and collect items to fight the big monster that is hiding in the kings bedroom. This game was made for the global game jam 2024 where the theme was make me laugh. I was really proud of this game since it was the first game i made in Unity with a group of artists.</p>
+        </div>
+        <div class="inventory-feature-grid" data-aos="fade-up" data-aos-delay="120">
+            <article class="inventory-feature">
+              <i class="bi bi-compass" aria-hidden="true"></i>
+              <h3>Exploration</h3>
+              <p>Explore the game world and discover useful objects.</p>
+            </article>
+            <article class="inventory-feature">
+              <i class="bi bi-box-seam" aria-hidden="true"></i>
+              <h3>Item collection</h3>
+              <p>Gather items needed to prepare for the final encounter.</p>
+            </article>
+            <article class="inventory-feature">
+              <i class="bi bi-bug" aria-hidden="true"></i>
+              <h3>Boss encounter</h3>
+              <p>Use what you find to take on the monster in the king?s bedroom.</p>
+            </article>
+            <article class="inventory-feature">
+              <i class="bi bi-people" aria-hidden="true"></i>
+              <h3>Artist collaboration</h3>
+              <p>A game jam project developed alongside a team of seven artists.</p>
+            </article>
+        </div>
+        <div id="project-gallery" class="inventory-gallery-section" data-aos="fade-up">
+          <div class="inventory-gallery-heading"><div><span class="section-kicker">Project media</span><h2>Screenshots &amp; videos</h2></div><span>4 items</span></div>
+          <div class="inventory-gallery">
+            <figure class="inventory-gallery-item">
+              <a href="../assets/img/portfolio/Gumpy/GumpyMain.jpg" class="glightbox" data-gallery="almightygumpy" data-title="The All-Mighty Gumpy GumpyMain screenshot">
+                <img src="../assets/img/portfolio/Gumpy/GumpyMain.jpg" alt="The All-Mighty Gumpy GumpyMain screenshot" loading="lazy">
+              </a>
+              <figcaption>Gumpymain</figcaption>
+            </figure>
+            <figure class="inventory-gallery-item">
+              <a href="../assets/img/portfolio/Gumpy/GumpyHouse.png" class="glightbox" data-gallery="almightygumpy" data-title="The All-Mighty Gumpy GumpyHouse screenshot">
+                <img src="../assets/img/portfolio/Gumpy/GumpyHouse.png" alt="The All-Mighty Gumpy GumpyHouse screenshot" loading="lazy">
+              </a>
+              <figcaption>Gumpyhouse</figcaption>
+            </figure>
+            <figure class="inventory-gallery-item inventory-gallery-video">
+              <video controls preload="metadata" aria-label="AlmightyGumpy gameplay video"><source src="../assets/img/portfolio/Gumpy/Gumpy.mp4"></video>
+              <figcaption>Gumpy</figcaption>
+            </figure>
+            <figure class="inventory-gallery-item inventory-gallery-video">
+              <video controls preload="metadata" aria-label="AlmightyGumpy gameplay video"><source src="../assets/img/portfolio/Gumpy/Gumpy2.mp4"></video>
+              <figcaption>Gumpy2</figcaption>
+            </figure>
           </div>
         </div>
-      </div>
-    </div><!-- End Page Title -->
-
-    <!-- Portfolio Details Section -->
-    <section id="portfolio-details" class="portfolio-details section dev-section project-detail-section">
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
-
-        <div class="row gy-4">
-
-          <div class="col-lg-8">
-            <div class="portfolio-details-slider swiper init-swiper">
-
-              <script type="application/json" class="swiper-config">
-                {
-                  "loop": true,
-                  "speed": 600,
-                  "autoplay": {
-                    "delay": 9999999
-                  },
-                  "slidesPerView": "auto",
-                  "pagination": {
-                    "el": ".swiper-pagination",
-                    "type": "bullets",
-                    "clickable": true
-                  }
-                }
-              </script>
-
-              <div class="swiper-wrapper align-items-center">
-
-                <div class="swiper-slide">
-                  <img src="../assets/img/portfolio/Gumpy/GumpyMain.jpg" alt="The All-Mighty Gumpy GumpyMain screenshot">
-                </div>
-
-                <div class="swiper-slide">
-                  <img src="../assets/img/portfolio/Gumpy/GumpyHouse.png" alt="The All-Mighty Gumpy GumpyHouse screenshot">
-                </div>
-
-                <div class="swiper-slide">
-                  <video controls loading="lazy" class="swiper-slide">
-                    <source src="../assets/img/portfolio/Gumpy/Gumpy.mp4">
-                  </video>
-                </div>
-
-                <div class="swiper-slide">
-                  <video controls loading="lazy" class="swiper-slide">
-                    <source src="../assets/img/portfolio/Gumpy/Gumpy2.mp4">
-                  </video>
-                </div>
-
-              </div>
-              <div class="swiper-pagination"></div>
-            </div>
-          </div>
-
-            <div class="col-lg-4">
-            <div id="project-information" class="portfolio-info" data-aos="fade-up" data-aos-delay="200">
-              <h3>Project Information</h3>
-              <ul>
-                <li><strong>Name</strong> AlmightyGumpy</li>
-                <li><strong>Details</strong> <small><i>Unity, PC, Story, Multiplayer</i></small></li>
-                <li><strong>Project Date</strong> 20th January, 2024</li>
-                <li><strong>Project Duration</strong> 36h</li>
-                <li><strong>GitHub</strong>
-                  <a href="https://github.com/Nqrdie/AlmightyGumpy" target="_blank">AlmightyGumpy</a>
-                </li>
-              </ul>
-
-              <h5><strong>Description</strong></h5>
-              <p>
-                The All-mighty Gumpy is a game where you walk around and collect items to fight the big monster that is
-                hiding in the kings bedroom. This game was made for the global game jam 2024 where the theme was make me
-                laugh. I was really proud of this game since it was the first game i made in Unity with a group of
-                artists.
-              </p>
-              
-              <h5><strong>Role & Contribution</strong></h5>
-              <ul>
-                <li><strong>Gameplay programming</strong></li>
-                <p>Everything</p>
-                                <li><strong>Role</strong></li>
-                <p>Since i was the only dev with 7 artists i was responsible for everything about programming</p>
-              </ul>
-            </div>
-
-        </div>
-
-                        <!-- Prism.js CSS -->
-        <link href="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/themes/prism-tomorrow.min.css"
-          rel="stylesheet" />
-
-        <div id="project-code" class="portfolio-info">
-          <h3>Code Snippets & Videos</h3>
-          <ul>
-            <li>Below are some code snippets from the project that I made along with related videos demonstrating
-              their
-              functionality</li>
-          </ul>
-        </div>
-
-        <div class="code-snippets">
+        <section id="project-code" class="inventory-code-section" data-aos="fade-up">
+          <div class="inventory-gallery-heading"><div><span class="section-kicker">Implementation</span><h2>Code snippets</h2></div></div>
+          <div class="inventory-code-grid">
+          <article class="inventory-code-card"><div class="inventory-code-meta"><h3>GateKeeperText.cs</h3><p><strong>Language</strong> C#</p><p><strong>Description</strong> Controls the gatekeeper character’s on-screen dialogue.</p></div><div class="code-snippets">
           <div class="code-snippet-wrapper">
             <!-- Zoom buttons -->
             <div class="zoom-controls">
@@ -233,13 +166,13 @@ public class GateKeeperText : MonoBehaviour
 
             if (objectsGathered == false)
             {
-                
+
                 StartCoroutine(TypeDialog(Text));
             }
             if (objectsGathered == true)
             {
                 StartCoroutine(TypeDialog(TextAfterCollecting));
-                
+
             }
 
         }
@@ -271,7 +204,7 @@ public class GateKeeperText : MonoBehaviour
         {
             gameManager.gameDone = true;
         }
- 
+
 
         dialogFinished = true;
     }
@@ -284,7 +217,7 @@ public class GateKeeperText : MonoBehaviour
         textBoxActive = false;
         thisScript.enabled = false;
         movement.movePossible = true;
-        
+
     }
 
     IEnumerator Reset()
@@ -298,28 +231,9 @@ public class GateKeeperText : MonoBehaviour
           </div>
 
           <!-- Right Side: Info and Video -->
-          <div class="right-content">
-            <div class="portfolio-info">
-              <h3>Dialog Script</h3>
-              <ul>
-                <li><strong>Language</strong> C#</li>
-                <li><strong>Description</strong> This script is responsible for the dialogs in the game. At the time since this was my first real project i was pretty proud of this</li>
-              </ul>
-            </div>
 
-            <!-- Video below the info -->
-            <div class="portfolio-video">
-              <video controls loading="lazy" width="100%">
-                <source src="">
-              </video>
-            </div>
-          </div>
-        </div>
-
-
-
-
-        <div class="code-snippets">
+        </div></article>
+          <article class="inventory-code-card"><div class="inventory-code-meta"><h3>Movement.cs</h3><p><strong>Language</strong> C#</p><p><strong>Description</strong> Implements the player movement behavior for the game.</p></div><div class="code-snippets">
           <div class="code-snippet-wrapper">
             <!-- Zoom buttons -->
             <div class="zoom-controls">
@@ -410,73 +324,22 @@ public class Movement : MonoBehaviour
           </div>
 
           <!-- Right Side: Info and Video -->
-          <div class="right-content">
-            <div class="portfolio-info">
-              <h3>Movement Script</h3>
-              <ul>
-                <li><strong>Language</strong> C#</li>
-                <li><strong>Description</strong> This script is responsible for the movement mechanics in the game.</li>
-              </ul>
-            </div>
 
-            <!-- Video below the info -->
-            <div class="portfolio-video">
-              <video controls loading="lazy" width="100%">
-                <source src="">
-              </video>
-            </div>
+        </div></article>
           </div>
-        </div>
-
+        </section>
+        <div class="inventory-project-footer"><a class="text-link" href="../Portfolio/"><i class="bi bi-arrow-left" aria-hidden="true"></i> Back to Projects</a></div>
       </div>
-
-              <!-- Prism.js JS -->
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-csharp.min.js"></script>
-
-      </div>
-
-    </section><!-- /Portfolio Details Section -->
-
+    </section>
   </main>
-
-  <footer id="footer" class="footer dark-background">
-    <div class="container">
-      <h3 class="sitename">Links</h3>
-      <div class="social-links d-flex justify-content-center">
-        <a href="https://github.com/Nqrdie"><i class="bi bi-github"></i></a>
-        <a href="https://www.linkedin.com/in/roy-van-leeuwen-42a820341/"><i class="bi bi-linkedin"></i></a>
-      </div>
-      <div class="container">
-        <div class="copyright">
-          <span>Copyright</span> <strong class="px-1 sitename">Roy van Leeuwen</strong> <span>All Rights Reserved</span>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i
-      class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Preloader -->
+  <footer id="footer" class="footer dark-background"><div class="container"><div class="copyright"><span>Copyright</span> <strong class="px-1 sitename">Roy van Leeuwen</strong> <span>All Rights Reserved</span></div></div></footer>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Scroll to top"><i class="bi bi-arrow-up-short"></i></a>
   <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
   <script src="../assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="../assets/vendor/php-email-form/validate.js"></script>
   <script src="../assets/vendor/aos/aos.js"></script>
-  <script src="../assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="../assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="../assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="../assets/vendor/swiper/swiper-bundle.min.js"></script>
   <script src="../assets/vendor/glightbox/js/glightbox.min.js"></script>
-  <script src="../assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="../assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-
-  <!-- Main JS File -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/prism.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/prism/1.29.0/components/prism-csharp.min.js"></script>
   <script src="../assets/js/main.js"></script>
-
 </body>
-
 </html>

@@ -363,6 +363,12 @@
       }
     });
 
+    const isAtPageBottom = window.scrollY > 0 &&
+      window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+    if (isAtPageBottom) {
+      currentLink = samePageNavLinks[samePageNavLinks.length - 1];
+    }
+
     setActiveNavLink(currentLink);
   }
 
@@ -385,6 +391,7 @@
 
   window.addEventListener('load', updateActiveSectionNav);
   document.addEventListener('scroll', updateActiveSectionNav, { passive: true });
+  window.addEventListener('resize', updateActiveSectionNav);
 
   // Make full-card portfolio links navigate reliably, even when enhanced hover/tilt scripts are active
   document.querySelectorAll('.portfolio-card-link').forEach(card => {
